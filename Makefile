@@ -10,7 +10,8 @@ endif
 endif
 BTF ?= /sys/kernel/btf/vmlinux
 BUILD := build
-CPPFLAGS += -Isrc -I$(BUILD)
+CPPFLAGS += -Isrc
+GENERATED_HEADERS := -isystem $(BUILD)
 CFLAGS ?= -O2 -g
 WARNINGS := -Wall -Wextra -Werror
 USER_SOURCES := src/user/monitor.c src/user/policy.c src/user/output.c
@@ -31,14 +32,14 @@ $(BUILD):
 $(BUILD)/vmlinux.h: $(BTF) | $(BUILD)
 	$(BPFTOOL) btf dump file $< format c > $@
 
-$(BUILD)/monitor.bpf.o: src/bpf/monitor.bpf.c src/common.h $(BUILD)/vmlinux.h
-	$(CLANG) -target bpfel -O2 -g $(WARNINGS) $(CPPFLAGS) -c $< -o $@
+$(BUILD)/monitor.bpf.o: src/bpf/monitor.bpf.c src/common.h $(BUILD)/vmlinux.h Makefile
+	$(CLANG) -target bpfel -O2 -g $(WARNINGS) $(CPPFLAGS) $(GENERATED_HEADERS) -c $< -o $@
 
 $(BUILD)/monitor.skel.h: $(BUILD)/monitor.bpf.o
 	$(BPFTOOL) gen skeleton $< name runtime_bpf > $@
 
-$(BUILD)/runtime-monitor: $(USER_SOURCES) src/common.h src/user/policy.h src/user/output.h $(BUILD)/monitor.skel.h
-	$(CC) $(CPPFLAGS) $(CFLAGS) $(WARNINGS) $(USER_SOURCES) -o $@ \
+$(BUILD)/runtime-monitor: $(USER_SOURCES) src/common.h src/user/policy.h src/user/output.h $(BUILD)/monitor.skel.h Makefile
+	$(CC) $(CPPFLAGS) $(GENERATED_HEADERS) $(CFLAGS) $(WARNINGS) $(USER_SOURCES) -o $@ \
 		$$($(PKG_CONFIG) --cflags --libs libbpf yaml-0.1)
 
 $(BUILD)/landlock-run: src/user/landlock.c | $(BUILD)

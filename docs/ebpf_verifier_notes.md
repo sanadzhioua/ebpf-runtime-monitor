@@ -1,6 +1,6 @@
 # eBPF build and verifier notes
 
-The Makefile generates `vmlinux.h` from kernel BTF, builds the little-endian BPF objects with Clang and generates the libbpf skeleton. The tracepoint context uses a BTF-described `trace_event_raw_sys_enter`. The generated headers and binaries stay in `build/`. An explicit `BTF=/path/to/vmlinux` can be used for compilation.
+The Makefile generates `vmlinux.h` from kernel BTF, builds the little-endian BPF objects with Clang and generates the libbpf skeleton. The tracepoint context uses a BTF-described `trace_event_raw_sys_enter`. The generated headers and binaries stay in `build/`. The compiler treats the generated headers as system headers because different kernel BTF dumps can emit declarations that produce warnings. Project sources still compile with `-Werror`. An explicit `BTF=/path/to/vmlinux` can be used for compilation.
 
 ## A verifier error caught in development
 

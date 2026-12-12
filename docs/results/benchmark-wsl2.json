@@ -1,0 +1,477 @@
+{
+  "os_release": "Ubuntu 24.04.3 LTS",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "architecture": "x86_64",
+  "logical_cpus": 16,
+  "iterations": 100000,
+  "pairs_per_mode": 7,
+  "clock": "CLOCK_MONOTONIC",
+  "median_overhead_percent": {
+    "count_only": {
+      "execve": 1.6735749455341065,
+      "openat": 22.852041847239125,
+      "mprotect": 130.9685981300065,
+      "ptrace": 205.21047034982436
+    },
+    "emit_matches": {
+      "execve": 61.021319945470864,
+      "openat": 163.84585360622913,
+      "mprotect": 556.1373434094439,
+      "ptrace": 806.388278159473
+    }
+  },
+  "samples": {
+    "count_only": [
+      {
+        "baseline_ns_per_operation": {
+          "execve": 43743.34367,
+          "openat": 5831.86478,
+          "mprotect": 797.91654,
+          "ptrace": 456.04275
+        },
+        "monitored_ns_per_operation": {
+          "execve": 44475.42131,
+          "openat": 7164.56496,
+          "mprotect": 1874.41723,
+          "ptrace": 1378.21156
+        },
+        "overhead_percent": {
+          "execve": 1.6735749455341065,
+          "openat": 22.852041847239125,
+          "mprotect": 134.91394601244883,
+          "ptrace": 202.21104490752236
+        },
+        "matched": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 44052.911,
+          "openat": 5784.17857,
+          "mprotect": 802.8349,
+          "ptrace": 452.13462
+        },
+        "monitored_ns_per_operation": {
+          "execve": 44229.0578,
+          "openat": 7016.38386,
+          "mprotect": 1854.28333,
+          "ptrace": 1377.91125
+        },
+        "overhead_percent": {
+          "execve": 0.3998528042789218,
+          "openat": 21.303029895911397,
+          "mprotect": 130.9669559706485,
+          "ptrace": 204.75685538081558
+        },
+        "matched": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 43853.80981,
+          "openat": 5881.58079,
+          "mprotect": 790.70385,
+          "ptrace": 462.01802
+        },
+        "monitored_ns_per_operation": {
+          "execve": 44412.54886,
+          "openat": 7252.79133,
+          "mprotect": 1856.76044,
+          "ptrace": 1411.66214
+        },
+        "overhead_percent": {
+          "execve": 1.2740946622899596,
+          "openat": 23.313639461203415,
+          "mprotect": 134.8237510162623,
+          "ptrace": 205.5426582712077
+        },
+        "matched": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 43485.0691,
+          "openat": 5859.81455,
+          "mprotect": 801.73219,
+          "ptrace": 449.4728
+        },
+        "monitored_ns_per_operation": {
+          "execve": 44634.77264,
+          "openat": 7073.88142,
+          "mprotect": 1851.7496,
+          "ptrace": 1384.43084
+        },
+        "overhead_percent": {
+          "execve": 2.643904134902253,
+          "openat": 20.718520349760894,
+          "mprotect": 130.9685981300065,
+          "ptrace": 208.01215112460642
+        },
+        "matched": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 43012.03925,
+          "openat": 5775.44042,
+          "mprotect": 795.42544,
+          "ptrace": 461.61514
+        },
+        "monitored_ns_per_operation": {
+          "execve": 44484.85384,
+          "openat": 7280.07323,
+          "mprotect": 1816.15059,
+          "ptrace": 1408.89774
+        },
+        "overhead_percent": {
+          "execve": 3.424191495407891,
+          "openat": 26.052260963329267,
+          "mprotect": 128.32442849703173,
+          "ptrace": 205.21047034982436
+        },
+        "matched": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 42904.04526,
+          "openat": 5733.40039,
+          "mprotect": 795.20892,
+          "ptrace": 465.10433
+        },
+        "monitored_ns_per_operation": {
+          "execve": 46633.16752,
+          "openat": 7159.75111,
+          "mprotect": 1996.34478,
+          "ptrace": 1435.79976
+        },
+        "overhead_percent": {
+          "execve": 8.691773088997534,
+          "openat": 24.87791926215013,
+          "mprotect": 151.04657779744218,
+          "ptrace": 208.70487918269865
+        },
+        "matched": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 44986.94459,
+          "openat": 5945.79692,
+          "mprotect": 859.19088,
+          "ptrace": 478.43145
+        },
+        "monitored_ns_per_operation": {
+          "execve": 44396.16129,
+          "openat": 7052.11258,
+          "mprotect": 1849.71685,
+          "ptrace": 1390.73528
+        },
+        "overhead_percent": {
+          "execve": -1.3132327731617655,
+          "openat": 18.606684265967168,
+          "mprotect": 115.28590363994553,
+          "ptrace": 190.68642540117295
+        },
+        "matched": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      }
+    ],
+    "emit_matches": [
+      {
+        "baseline_ns_per_operation": {
+          "execve": 43845.94245,
+          "openat": 5828.89407,
+          "mprotect": 792.61635,
+          "ptrace": 446.81446
+        },
+        "monitored_ns_per_operation": {
+          "execve": 71415.75151,
+          "openat": 16755.34164,
+          "mprotect": 5907.87383,
+          "ptrace": 4553.51791
+        },
+        "overhead_percent": {
+          "execve": 62.87881504985189,
+          "openat": 187.45318475139138,
+          "mprotect": 645.3636087622972,
+          "ptrace": 919.1071054414845
+        },
+        "matched": {
+          "execve": 100001,
+          "openat": 100001,
+          "mprotect": 100093,
+          "ptrace": 100001
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 47419.24226,
+          "openat": 6925.30571,
+          "mprotect": 978.81643,
+          "ptrace": 466.01201
+        },
+        "monitored_ns_per_operation": {
+          "execve": 77342.48175,
+          "openat": 16630.59249,
+          "mprotect": 5467.9166,
+          "ptrace": 4331.98873
+        },
+        "overhead_percent": {
+          "execve": 63.10358003177423,
+          "openat": 140.14235885624174,
+          "mprotect": 458.62533897188456,
+          "ptrace": 829.587357630547
+        },
+        "matched": {
+          "execve": 100001,
+          "openat": 100001,
+          "mprotect": 101516,
+          "ptrace": 100001
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 43158.86789,
+          "openat": 5980.67697,
+          "mprotect": 799.29048,
+          "ptrace": 466.06323
+        },
+        "monitored_ns_per_operation": {
+          "execve": 69494.97875,
+          "openat": 15706.18249,
+          "mprotect": 5834.04124,
+          "ptrace": 4159.09609
+        },
+        "overhead_percent": {
+          "execve": 61.021319945470864,
+          "openat": 162.61546257697307,
+          "mprotect": 629.9025055321565,
+          "ptrace": 792.3888052700489
+        },
+        "matched": {
+          "execve": 100001,
+          "openat": 100001,
+          "mprotect": 100013,
+          "ptrace": 100001
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 44238.52714,
+          "openat": 5750.24326,
+          "mprotect": 799.09273,
+          "ptrace": 451.69777
+        },
+        "monitored_ns_per_operation": {
+          "execve": 69949.98862,
+          "openat": 16186.07288,
+          "mprotect": 5243.14581,
+          "ptrace": 4421.69241
+        },
+        "overhead_percent": {
+          "execve": 58.120066698043345,
+          "openat": 181.4850111228164,
+          "mprotect": 556.1373434094439,
+          "ptrace": 878.9050784997233
+        },
+        "matched": {
+          "execve": 100001,
+          "openat": 100001,
+          "mprotect": 100013,
+          "ptrace": 100001
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 43569.54053,
+          "openat": 5788.02971,
+          "mprotect": 799.76483,
+          "ptrace": 452.74187
+        },
+        "monitored_ns_per_operation": {
+          "execve": 70725.36932,
+          "openat": 15967.46058,
+          "mprotect": 5466.81672,
+          "ptrace": 4103.59924
+        },
+        "overhead_percent": {
+          "execve": 62.327553744345174,
+          "openat": 175.87039770049836,
+          "mprotect": 583.5530289572748,
+          "ptrace": 806.388278159473
+        },
+        "matched": {
+          "execve": 100001,
+          "openat": 100001,
+          "mprotect": 100052,
+          "ptrace": 100001
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 47077.83793,
+          "openat": 6141.54984,
+          "mprotect": 821.42118,
+          "ptrace": 480.42197
+        },
+        "monitored_ns_per_operation": {
+          "execve": 70821.20439,
+          "openat": 16204.2246,
+          "mprotect": 4885.96826,
+          "ptrace": 3988.14897
+        },
+        "overhead_percent": {
+          "execve": 50.43427545526622,
+          "openat": 163.84585360622913,
+          "mprotect": 494.8188796397969,
+          "ptrace": 730.1345939695473
+        },
+        "matched": {
+          "execve": 100001,
+          "openat": 100001,
+          "mprotect": 100013,
+          "ptrace": 100001
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      },
+      {
+        "baseline_ns_per_operation": {
+          "execve": 43575.6161,
+          "openat": 5881.44148,
+          "mprotect": 807.97946,
+          "ptrace": 464.3333
+        },
+        "monitored_ns_per_operation": {
+          "execve": 69538.06937,
+          "openat": 15362.58673,
+          "mprotect": 5044.57912,
+          "ptrace": 4011.01214
+        },
+        "overhead_percent": {
+          "execve": 59.58023223451336,
+          "openat": 161.2044476212318,
+          "mprotect": 524.3449703535781,
+          "ptrace": 763.821771990077
+        },
+        "matched": {
+          "execve": 100001,
+          "openat": 100001,
+          "mprotect": 100013,
+          "ptrace": 100001
+        },
+        "dropped": {
+          "execve": 0,
+          "openat": 0,
+          "mprotect": 0,
+          "ptrace": 0
+        }
+      }
+    ]
+  }
+}

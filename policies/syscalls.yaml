@@ -1,0 +1,11 @@
+# Each hook accepts one rule. Missing hooks default to disabled.
+execve:
+  match: exact
+  path: /usr/bin/id
+openat:
+  match: exact
+  path: /etc/shadow
+mprotect:
+  match: write_exec
+ptrace:
+  match: disabled
